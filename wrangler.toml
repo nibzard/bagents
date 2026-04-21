@@ -1,0 +1,8 @@
+name = "ai-traffic-probe"
+main = "src/worker.js"
+compatibility_date = "2026-04-10"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ai-traffic-probe"
+database_id = "f4c4013d-f826-43ee-98f0-84457f47175d"
